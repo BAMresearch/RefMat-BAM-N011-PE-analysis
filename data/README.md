@@ -25,6 +25,10 @@ It can be found as a dataset on Zenodo: https://zenodo.org/records/25050927
 
 ## Checksums
 
+    md5sum -b data/RefMat-BAM-N011-PE-data-v1.0.0.zip
+
+    c0f0679bbfeed4fd4866fb4ec9554cd6 *data/RefMat-BAM-N011-PE-data-v1.0.0.zip
+
     sha256sum -b RefMat-BAM-N011-PE-data-v1.0.0.zip
 
     725a3a8c3309b4dc22b5ad8113be3b8374435a3423f351b0b6ee2074e436e9c9 *RefMat-BAM-N011-PE-data-v1.0.0.zip
